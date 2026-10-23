@@ -1,0 +1,4 @@
+﻿Problém;Nejlepší;Nejhorší
+Sphere;σ = 0.01, p_m = 0.1, průměr = 5.927e-05;σ = 0.3, p_m = 1, průměr = 12.48
+Schwefel;σ = 0.3, p_m = 0.1, průměr = 132.7;σ = 0.3, p_m = 1, průměr = 2010
+Rastrigin;σ = 0.1, p_m = 0.1, průměr = 0.3423;σ = 0.3, p_m = 1, průměr = 77.71
