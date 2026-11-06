@@ -1,0 +1,10 @@
+﻿Problém,Algoritmus,Nejlepší,Nejhorší,Průměr,Medián,Směrodatná odchylka
+Sphere,DE/rand/1/bin,3.505e-16,6.911e-14,1.583e-14,9.488e-15,1.976e-14
+Sphere,DE/best/1/bin,8.323e-11,0.05861,0.01163,0.001763,0.01957
+Sphere,jDE,4.098e-18,2.108e-15,7.09e-16,4.225e-16,6.852e-16
+Schwefel,DE/rand/1/bin,0.1757,981.5,354.8,128.9,419.8
+Schwefel,DE/best/1/bin,355.4,1441,897.8,847.7,353.5
+Schwefel,jDE,0.0001273,0.0001288,0.0001275,0.0001273,4.887e-07
+Rastrigin,DE/rand/1/bin,13.26,24.57,22.02,23.27,3.382
+Rastrigin,DE/best/1/bin,6.972,25.9,14.04,13.93,5.624
+Rastrigin,jDE,2.169e-06,0.1708,0.01781,0.0002139,0.05378
