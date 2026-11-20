@@ -1,0 +1,10 @@
+﻿Problém,Algoritmus,Nejlepší,Nejhorší,Průměr,Medián,Směrodatná odchylka
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",9.374e-17,7.932e-13,4.115e-14,4.894e-15,1.449e-13
+Sphere,"PSO: w=0.7, c=1.496, hvězda",1.132e-20,4.925e-18,4.026e-19,1.139e-19,9.163e-19
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",1.86e-16,4.339e-14,6.978e-15,3.219e-15,9.751e-15
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",355.3,1244,858.7,917.9,250.8
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",730.4,1796,1294,1352,294.4
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",236.9,1546,1102,1184,293.5
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",0.995,10.64,5.501,4.975,2.039
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",1.99,19.9,9.257,8.461,4.402
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",3.98,11.94,7.067,6.965,2.281

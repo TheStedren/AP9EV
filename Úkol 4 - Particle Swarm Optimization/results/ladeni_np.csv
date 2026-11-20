@@ -1,0 +1,37 @@
+﻿Problém,Algoritmus,NP,Průměr,Medián
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",20,8.538e-19,3.07e-20
+Sphere,"PSO: w=0.7, c=1.496, hvězda",20,7.829e-27,1.366e-27
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",20,6.415e-22,1.378e-22
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",20,950.1,1017
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",20,1382,1421
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",20,1260,1333
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",20,6.335,5.97
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",20,10.48,9.95
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",20,7.495,6.965
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",30,4.115e-14,4.894e-15
+Sphere,"PSO: w=0.7, c=1.496, hvězda",30,4.026e-19,1.139e-19
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",30,6.978e-15,3.219e-15
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",30,858.7,917.9
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",30,1294,1352
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",30,1102,1184
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",30,5.501,4.975
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",30,9.257,8.461
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",30,7.067,6.965
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",50,4.173e-10,1.897e-10
+Sphere,"PSO: w=0.7, c=1.496, hvězda",50,8.17e-13,4.603e-13
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",50,3.661e-09,2.941e-09
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",50,867.2,917.9
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",50,1146,1204
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",50,937.6,918
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",50,6.43,6.052
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",50,8.427,7.96
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",50,5.749,5.067
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",100,3.524e-06,1.887e-06
+Sphere,"PSO: w=0.7, c=1.496, hvězda",100,2.42e-07,1.827e-07
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",100,5.763e-05,5.456e-05
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",100,920.8,898.4
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",100,892.9,898.2
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",100,988,979.3
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",100,7.38,7.239
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",100,6.852,6.226
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",100,6.942,6.29

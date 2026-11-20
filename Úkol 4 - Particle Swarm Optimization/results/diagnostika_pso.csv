@@ -1,0 +1,10 @@
+﻿Problém,Algoritmus,Iterace (průměr),Podíl pozic mimo oblast [%]
+Sphere,"PSO: w 0.8→0.3, c=2, hvězda",333,0.0
+Sphere,"PSO: w=0.7, c=1.496, hvězda",333,0.0
+Sphere,"PSO: w=0.7, c=1.496, kruh (N=3)",333,0.0
+Schwefel,"PSO: w 0.8→0.3, c=2, hvězda",356,6.5
+Schwefel,"PSO: w=0.7, c=1.496, hvězda",338,1.5
+Schwefel,"PSO: w=0.7, c=1.496, kruh (N=3)",344,3.2
+Rastrigin,"PSO: w 0.8→0.3, c=2, hvězda",333,0.0
+Rastrigin,"PSO: w=0.7, c=1.496, hvězda",333,0.0
+Rastrigin,"PSO: w=0.7, c=1.496, kruh (N=3)",333,0.1
