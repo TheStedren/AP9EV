@@ -1,0 +1,10 @@
+﻿Problém,Algoritmus,Nejlepší,Nejhorší,Průměr,Medián,Směrodatná odchylka
+Sphere,SOMA: All-To-Random,2.641e-05,0.002495,0.0003736,0.0002046,0.0005079
+Sphere,SOMA: All-To-Best,1.843e-06,0.0003829,7.599e-05,3.39e-05,9.286e-05
+Sphere,SOMA: All-To-All,0.7941,5.17,2.682,2.605,1.108
+Schwefel,SOMA: All-To-Random,0.07759,121.7,10.46,1.139,30.2
+Schwefel,SOMA: All-To-Best,0.02287,128.5,28.32,0.2865,51.52
+Schwefel,SOMA: All-To-All,296,1211,875.2,880.2,207
+Rastrigin,SOMA: All-To-Random,0.009892,2.284,0.6001,0.3681,0.562
+Rastrigin,SOMA: All-To-Best,0.01055,4.043,0.9856,1.01,0.9369
+Rastrigin,SOMA: All-To-All,14.68,36.98,27.05,26.47,6.386

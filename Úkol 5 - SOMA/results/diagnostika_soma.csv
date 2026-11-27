@@ -1,0 +1,16 @@
+﻿Algoritmus,NP,Ohodnocení na cyklus,Počet cyklů
+SOMA: All-To-Random,5,135,74.0
+SOMA: All-To-Random,10,270,37.0
+SOMA: All-To-Random,20,540,18.5
+SOMA: All-To-Random,30,810,12.3
+SOMA: All-To-Random,50,1350,7.4
+SOMA: All-To-Best,5,108,92.5
+SOMA: All-To-Best,10,243,41.1
+SOMA: All-To-Best,20,513,19.5
+SOMA: All-To-Best,30,783,12.7
+SOMA: All-To-Best,50,1323,7.5
+SOMA: All-To-All,5,540,18.5
+SOMA: All-To-All,10,2430,4.1
+SOMA: All-To-All,20,10260,1.0
+SOMA: All-To-All,30,23490,0.4
+SOMA: All-To-All,50,66150,0.2
