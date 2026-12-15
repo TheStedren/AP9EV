@@ -1,0 +1,31 @@
+﻿Instance,Algoritmus,Úspěšné běhy,Počet běhů,Průměr ohodnocení
+f9,GA: Real Gauss Mut.,0,31,500000
+f9,DE/rand/1/bin,0,31,500000
+f9,DE/best/1/bin,0,31,500000
+f9,jDE,31,31,78079
+f9,"PSO: w 0.8->0.3, c=2, star",0,31,500000
+f9,"PSO: w=0.7, c=1.496, star",0,31,500000
+f9,"PSO: w=0.7, c=1.496, ring",0,31,500000
+f9,SOMA: All-To-Random,0,31,500000
+f9,SOMA: All-To-Best,0,31,500000
+f9,SOMA: All-To-All,0,31,500000
+f19,GA: Real Gauss Mut.,0,31,1000000
+f19,DE/rand/1/bin,3,31,910897
+f19,DE/best/1/bin,0,31,1000000
+f19,jDE,1,31,972655
+f19,"PSO: w 0.8->0.3, c=2, star",0,31,1000000
+f19,"PSO: w=0.7, c=1.496, star",0,31,1000000
+f19,"PSO: w=0.7, c=1.496, ring",0,31,1000000
+f19,SOMA: All-To-Random,0,31,1000000
+f19,SOMA: All-To-Best,0,31,1000000
+f19,SOMA: All-To-All,0,31,1000000
+f21,GA: Real Gauss Mut.,0,31,1000000
+f21,DE/rand/1/bin,0,31,1000000
+f21,DE/best/1/bin,0,31,1000000
+f21,jDE,0,31,1000000
+f21,"PSO: w 0.8->0.3, c=2, star",0,31,1000000
+f21,"PSO: w=0.7, c=1.496, star",0,31,1000000
+f21,"PSO: w=0.7, c=1.496, ring",0,31,1000000
+f21,SOMA: All-To-Random,0,31,1000000
+f21,SOMA: All-To-Best,0,31,1000000
+f21,SOMA: All-To-All,0,31,1000000
